@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+*.pid
+.local/
+.pivot-ref/
+.workbuddy/
+outputs/
+coverage/
+.DS_Store
